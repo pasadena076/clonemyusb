@@ -6,7 +6,7 @@
 
 A free, lightweight Linux utility for cloning one USB drive to multiple destinations and formatting multiple drives in one click.
 
-![CloneMyUSB — USB cloning and batch formatting](assets/banner3.png)
+![CloneMyUSB — USB cloning and batch formatting](res/banner3.png)
 
 [![Download latest DEB](https://img.shields.io/badge/Download-Latest%20DEB-2476C4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pasadena076/clonemyusb/releases/latest)
 [![Donate on Boosty](https://img.shields.io/badge/Donate-Boosty-F15F2C?style=for-the-badge)](https://boosty.to/dena076/donate)
