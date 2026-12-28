@@ -34,7 +34,7 @@ Automatic USB detection, operation logs, four themes and four interface language
 Built for Ubuntu with GTK4. Download the latest `.deb` package from [Releases](../../releases/latest) and install it (adjust the filename to your version):
 
 ```bash
-sudo apt install ./CloneMyUSB_0.1.21.deb
+sudo apt install ./CloneMyUSB_*.deb
 ```
 
 Launch **CloneMyUSB** from your application menu.
