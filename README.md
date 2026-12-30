@@ -7,7 +7,7 @@
 
 A free Linux utility for **parallel USB cloning, batch formatting, disk image creation and multi-drive image restoration**. Built for Ubuntu with GTK4 and libadwaita.
 
-![CloneMyUSB — One tool. Multiple USB drives.](res/CloneMyUSB_banner.png)
+![CloneMyUSB — One tool. Multiple USB drives.](banner.png)
 
 [![Download latest DEB](https://img.shields.io/badge/Download-Latest%20DEB-2476C4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pasadena076/clonemyusb/releases/latest)
 [![Donate on Boosty](https://img.shields.io/badge/Donate-Boosty-F15F2C?style=for-the-badge)](https://boosty.to/dena076/donate)
@@ -16,7 +16,7 @@ A free Linux utility for **parallel USB cloning, batch formatting, disk image cr
 
 ### Parallel Cloning
 
-![Parallel cloning — one source, multiple destinations](res/feature-cloning.png)
+![Parallel cloning — one source, multiple destinations](cloning.png)
 
 - Clone one USB drive to multiple destinations simultaneously, bit for bit, without an intermediate image.
 - Monitor individual progress, write speed, speed graphs and estimated remaining time.
@@ -26,7 +26,7 @@ A free Linux utility for **parallel USB cloning, batch formatting, disk image cr
 
 ### Batch Formatting
 
-![Batch formatting — formatting presets and per-drive progress](res/feature-formatting.png)
+![Batch formatting — formatting presets and per-drive progress](formatting.png)
 
 - Format multiple USB drives using MBR or GPT and FAT32, NTFS, exFAT or ext4.
 - Choose one of ten color-coded presets or manually select a partition table and filesystem.
@@ -53,7 +53,7 @@ A free Linux utility for **parallel USB cloning, batch formatting, disk image cr
 
 ### Disk Images
 
-![Disk images — image selection and restoration progress](res/feature-images.png)
+![Disk images — image selection and restoration progress](images.png)
 
 - **Create Image:** save a full-device image in IMG, BIN or lossless compressed IMG.ZST format.
 - **Restore from Image:** drag and drop an image and restore it to multiple compatible USB drives simultaneously.
