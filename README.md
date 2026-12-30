@@ -7,7 +7,7 @@
 
 A free Linux utility for **parallel USB cloning, batch formatting, disk image creation and multi-drive image restoration**. Built for Ubuntu with GTK4 and libadwaita.
 
-![CloneMyUSB — One tool. Multiple USB drives.](banner.png)
+![CloneMyUSB — One tool. Multiple USB drives.](banner_neon.png)
 
 [![Download latest DEB](https://img.shields.io/badge/Download-Latest%20DEB-2476C4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pasadena076/clonemyusb/releases/latest)
 [![Donate on Boosty](https://img.shields.io/badge/Donate-Boosty-F15F2C?style=for-the-badge)](https://boosty.to/dena076/donate)
